@@ -6,10 +6,7 @@ L1/L2 Application & Technical Support Specialist with 5 years of experience supp
 enterprise SaaS and telecom platforms. Experienced in ticket handling, incident triage, Linux
 troubleshooting, SQL diagnostics, log analysis, production monitoring, and deployment
 support.
-Skilled in performing initial application and infrastructure checks, investigating reported issues,
-identifying potential causes, troubleshooting operational problems, and escalating incidents
-requiring deeper technical investigation. Additional experience in release operations,
-monitoring automation, and functional testing in enterprise environments
+
 ---
 ### 📈Impact:
 - Cut deployment times by 30 minutes through pipeline and script optimization
